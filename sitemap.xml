@@ -2,7 +2,7 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://ohsunghani.github.io/</loc>
-<lastmod>2026-11-27T00:00:00+09:00</lastmod>
+<lastmod>2026-11-29T00:00:00+09:00</lastmod>
 </url>
 <url>
 <loc>https://ohsunghani.github.io/about.html</loc>
@@ -315,6 +315,10 @@
 <url>
 <loc>https://ohsunghani.github.io/health/chronic-pain-irritability-and-daily-relationships.html</loc>
 <lastmod>2026-11-17T00:00:00+09:00</lastmod>
+</url>
+<url>
+<loc>https://ohsunghani.github.io/health/chronic-rhinitis-repeated-runny-nose-and-nasal-obstruction.html</loc>
+<lastmod>2026-11-29T00:00:00+09:00</lastmod>
 </url>
 <url>
 <loc>https://ohsunghani.github.io/health/chuna-and-manual-therapy-differences.html</loc>
@@ -774,7 +778,7 @@
 </url>
 <url>
 <loc>https://ohsunghani.github.io/health/</loc>
-<lastmod>2026-11-27T00:00:00+09:00</lastmod>
+<lastmod>2026-11-29T00:00:00+09:00</lastmod>
 </url>
 <url>
 <loc>https://ohsunghani.github.io/health/individual-herbal-prescriptions-and-in-house-preparation.html</loc>
@@ -991,6 +995,10 @@
 <url>
 <loc>https://ohsunghani.github.io/health/morning-dry-throat-and-mouth-breathing.html</loc>
 <lastmod>2026-11-20T00:00:00+09:00</lastmod>
+</url>
+<url>
+<loc>https://ohsunghani.github.io/health/morning-heaviness-fatigue-and-recovery-after-sleep.html</loc>
+<lastmod>2026-11-29T00:00:00+09:00</lastmod>
 </url>
 <url>
 <loc>https://ohsunghani.github.io/health/morning-heel-pain.html</loc>
