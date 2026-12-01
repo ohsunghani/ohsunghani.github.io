@@ -16,6 +16,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://ohsunghani.github.io/'
 VERSION = '20261110-compact1'
+FAVICON_LINK = '<link rel="icon" href="/favicon.png?v=20261201" type="image/png" sizes="128x128">'
 RSS_LINK = '<link rel="alternate" type="application/rss+xml" title="오성한의원 홈페이지 소식" href="'+SITE+'rss.xml">'
 ARTICLE_CREDIT = '<div class="small-note journal-article-credit">작성자: 한의사 김태환 · 직책: 오성한의원 대표원장</div>'
 CLINIC_ID = SITE + '#clinic'
@@ -341,7 +342,7 @@ def head(title, description, filename, schema=None):
     rss_link = '\n'+RSS_LINK if filename == 'health/index.html' else ''
     return f'''<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} | 오성한의원</title><meta name="description" content="{attr(description)}">
-<link rel="canonical" href="{url}"><link rel="icon" href="../favicon.png" type="image/png">{rss_link}
+<link rel="canonical" href="{url}">{FAVICON_LINK}{rss_link}
 <meta property="og:type" content="{'article' if schema and schema.get('@type') == 'Article' else 'website'}"><meta property="og:title" content="{attr(title)}"><meta property="og:description" content="{attr(description)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}og-image.png">
 <link rel="stylesheet" href="../style.css?v={VERSION}"><link rel="stylesheet" href="../pages.css?v={VERSION}"><link rel="stylesheet" href="../journal.css?v={VERSION}">
 {structured(schema) if schema else ''}'''
