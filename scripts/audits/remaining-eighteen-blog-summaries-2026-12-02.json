@@ -1,0 +1,1888 @@
+{
+  "date": "2026-12-02",
+  "baseline_commit": "87abf23356abbd4ace516f36a7ad0c8aed7860b0",
+  "user_scope": "Review the twenty-two candidates remaining after the prior nineteen publications. The user explicitly allowed more than 700 rendered body/subheading characters when a source-faithful summary falls slightly below 800. Publish suitable originals; do not invent material or pad the body.",
+  "candidates_reviewed": 22,
+  "new_articles": 18,
+  "deferred_candidates": 4,
+  "existing_articles": 453,
+  "total_articles": 471,
+  "source_mix": {
+    "naver": 18,
+    "tistory": 0
+  },
+  "region": "파주",
+  "counting_rule": "UTF-16 visible subheadings plus paragraphs, including spaces. Excludes article title, summary, source, author and related links.",
+  "minimum_characters": 731,
+  "maximum_characters": 971,
+  "columns_700_to_799": 4,
+  "method": "Actual original paragraphs and the original comparison table where used were read and manually compared. Source URLs, titles, dates and cited blocks rechecked on the public blog. Unsupported efficacy/mechanisms, categorical diagnoses, universal safety and insurance promises omitted; no new cases, advice or procedures added. Short originals retain their available context; no repetition or external facts used to meet the threshold.",
+  "original_years": {
+    "2026": 11,
+    "2025": 6,
+    "2023": 1
+  },
+  "columns": [
+    {
+      "source_id": "naver-224284290427",
+      "article": {
+        "slug": "cupping-marks-before-swimming-and-important-events",
+        "category": "treatment",
+        "title": "파주 부항 한의원 | 자국이 신경 쓰이는 일정 앞두고",
+        "excerpt": "수영장이나 촬영 일정을 앞둔 부항 자국의 고민, 자극을 줄이는 관리와 치료 전 상담을 정리했습니다.",
+        "takeaways": [
+          "중요한 일정 때문에 등에 남은 부항 자국을 걱정하는 상황에서 시작합니다.",
+          "시술 자리를 강하게 문지르지 않는 등 원문의 관리 내용을 담았습니다.",
+          "수영장·촬영 같은 일정은 치료 전에 이야기하도록 안내합니다."
+        ],
+        "sections": [
+          {
+            "heading": "이번 주말 수영장에 가야 한다면",
+            "paragraphs": [
+              "어깨나 등이 뻐근해 부항 치료를 받은 뒤 거울을 보고 자국을 걱정하는 분이 있습니다. 원문에는 이번 주말에 워터파크에 가야 하는데 등에 남은 자국을 어떻게 하면 좋겠느냐는 환자의 질문이 나옵니다. 옷차림이 얇아지는 계절에는 어깨와 등의 선명한 자국이 더 신경 쓰일 수 있습니다.",
+              "자국이 특정 부위에 더 진하게 보여 멍이 심하게 들었다고 표현하기도 합니다. 원문은 중요한 일정을 앞두고 이런 자국을 걱정하는 상황을 소개합니다. 자국이 남는 양상에는 개인의 피부 상태에 따른 차이가 있다는 내용도 함께 설명합니다."
+            ]
+          },
+          {
+            "heading": "강하게 문지르기보다 자극을 살핍니다",
+            "paragraphs": [
+              "원문은 부항을 받은 자리를 손이나 기구로 강하게 문지르면 피부가 상하거나 덧날 수 있다고 설명합니다. 주변 근육을 부드럽게 움직이거나 목과 어깨를 가볍게 스트레칭하는 내용을 소개합니다. 자국이 신경 쓰인다고 시술 자리를 세게 누르는 방식으로 관리하지 않는다는 취지입니다.",
+              "생활에서는 수분을 섭취하는 내용도 함께 안내하며 미지근하거나 따뜻한 물을 소개합니다. 원문에 있는 관리 방법 중 피부를 강하게 자극하지 않는 내용과 가벼운 움직임, 수분 섭취를 정리한 것입니다."
+            ]
+          },
+          {
+            "heading": "중요한 일정은 치료 전에 이야기해 주세요",
+            "paragraphs": [
+              "수영장 방문이나 웨딩 촬영, 바디프로필처럼 자국이 신경 쓰이는 일정이 있다면 치료 전에 미리 말해 달라고 원문에서 안내합니다. 필요에 따라 건부항의 압력을 약하게 조절하거나 물리치료와 약침 등 다른 치료를 고려하는 내용을 소개합니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224284290427",
+        "source_title": "부항자국 빨리 없애는 법, 파주 부항 오성한의원이 알려드립니다",
+        "published_date": "2026-06-03",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 673,
+      "heading_characters": 58,
+      "total_characters": 731,
+      "source_sha256": "3b0146f42554c2aeaa82591a32d4380eb0ed4b9ba2216da1232f7d0de8748074",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224284290427.html",
+      "sections_support": [
+        {
+          "heading": "이번 주말 수영장에 가야 한다면",
+          "paragraph_support": [
+            [
+              5,
+              7,
+              8,
+              10
+            ],
+            [
+              10,
+              18,
+              20,
+              33
+            ]
+          ]
+        },
+        {
+          "heading": "강하게 문지르기보다 자극을 살핍니다",
+          "paragraph_support": [
+            [
+              54,
+              56,
+              58
+            ],
+            [
+              56,
+              62,
+              66
+            ]
+          ]
+        },
+        {
+          "heading": "중요한 일정은 치료 전에 이야기해 주세요",
+          "paragraph_support": [
+            [
+              67,
+              69,
+              71,
+              73
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "자국 색을 순환 상태나 어혈 양으로 판단하는 설명, 색별 고정 소실 기간, 냉찜질 금지·온찜질의 일률적 권고, 자국이 빨리 사라지거나 전혀 남지 않는다는 보장은 제외했습니다. 원문에 실제 있는 관리와 일정 상담을 유지했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224284290427",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "5a9ad017ed01b8abad7f80681183cf5ae95d0c7bcf6430d1170371789878bb63"
+      }
+    },
+    {
+      "source_id": "naver-224282291044",
+      "article": {
+        "slug": "jaw-clicking-discomfort-and-related-muscle-tension",
+        "category": "pain",
+        "title": "파주 턱관절 한의원 | 소리와 뻐근함을 함께 살필 때",
+        "excerpt": "턱에서 나는 소리와 주변 근육의 뻐근함, 목·어깨와 함께 상태를 살피는 원문의 관점을 정리했습니다.",
+        "takeaways": [
+          "입을 벌릴 때 나는 소리와 턱 주변의 뻐근한 느낌을 소개합니다.",
+          "원문은 교합과 턱관절뿐 아니라 목 주변 정렬과 근육 긴장도 함께 설명합니다.",
+          "침·약침·한약 등 원문에 있는 치료의 구성을 정리했습니다."
+        ],
+        "sections": [
+          {
+            "heading": "턱에서 소리가 나거나 주변이 뻐근하다면",
+            "paragraphs": [
+              "입을 벌릴 때 딱하는 소리가 들리거나 턱 주변 근육이 뻐근한 느낌이 있을 수 있습니다. 원문은 이런 턱관절의 불편함에서 이야기를 시작합니다. 턱의 움직임만 따로 보기보다 목과 어깨, 주변 근육의 긴장을 함께 살피는 관점을 소개합니다.",
+              "원문에는 소리만 나고 통증은 없는데 진료가 필요한지 묻는 질문도 나옵니다. 어떤 소리와 불편함이 있는지 알아보는 맥락입니다. 소리와 통증, 턱 근육의 느낌을 구분해 설명하며 턱관절에 관한 환자의 궁금증을 담고 있습니다."
+            ]
+          },
+          {
+            "heading": "턱관절과 주변 상태를 함께 설명합니다",
+            "paragraphs": [
+              "원문의 비교표는 치아의 교합과 턱관절 디스크의 위치, 목의 정렬과 근막의 긴장 등 살펴볼 항목을 나누어 소개합니다. 부정교합과 이갈이 같은 구강의 문제, 자세와 주변 근육을 함께 설명하는 내용입니다. 턱관절의 불편함을 여러 측면에서 바라보자는 취지입니다.",
+              "턱 주변의 깨물근과 측두근에 긴장이 있는 경우를 설명하고, 스트레스에 따라 턱 근육이 경직되는 상황도 언급합니다. 원문은 이를 한의학적으로 간기울결이라는 개념과 연결해 소개합니다. 주변 근육과 몸 상태를 함께 살피며 진료를 설명하는 대목입니다."
+            ]
+          },
+          {
+            "heading": "침·약침·한약으로 소개하는 진료 구성",
+            "paragraphs": [
+              "침은 턱 주변 근육의 긴장을 다루는 치료로 소개됩니다. 약침은 한약 성분을 추출한 약침액을 사용하는 방식으로 설명하며, 한약도 몸 상태를 살피는 진료 구성에 포함되어 있습니다. 원문은 턱관절의 불편함과 주변의 긴장을 함께 다루려는 치료의 취지를 담고 있습니다.",
+              "파주 봉일천 오성한의원은 턱에서 느끼는 불편함과 주변 근육의 상태를 함께 살피는 진료를 소개합니다. 입을 벌릴 때의 소리나 턱 주변의 뻐근함이 궁금하다면 어떤 상황에서 불편한지 이야기하며 현재 상태를 상담해 보실 수 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224282291044",
+        "source_title": "턱관절에서 소리가 난다면? 턱관절 장애와 전신 불균형",
+        "published_date": "2026-05-28",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 801,
+      "heading_characters": 61,
+      "total_characters": 862,
+      "source_sha256": "1cf0f7a132e250ace325449bb5de756084b3cf1215c17ba1f3e3dd7521b05594",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224282291044.html",
+      "sections_support": [
+        {
+          "heading": "턱에서 소리가 나거나 주변이 뻐근하다면",
+          "paragraph_support": [
+            [
+              27,
+              85
+            ],
+            [
+              27,
+              65,
+              67
+            ]
+          ]
+        },
+        {
+          "heading": "턱관절과 주변 상태를 함께 설명합니다",
+          "paragraph_support": [
+            [
+              85
+            ],
+            [
+              52,
+              58
+            ]
+          ]
+        },
+        {
+          "heading": "침·약침·한약으로 소개하는 진료 구성",
+          "paragraph_support": [
+            [
+              52,
+              54,
+              60
+            ],
+            [
+              27,
+              73,
+              80
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "실제 원문 HTML의 비교표도 읽고 대조했습니다. 정해진 단계로 전신 변형이 진행한다는 주장·80% 수치·턱관절 소리만으로 디스크 이탈을 확정하는 설명·완치 및 보험 보장·추나 주력 홍보는 제외했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224282291044",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "a78ceebfc201a079c60f0b651828422063585a5f3d391c2b26d4ad8ea6f6ce75"
+      }
+    },
+    {
+      "source_id": "naver-224275269869",
+      "article": {
+        "slug": "a-digestive-comfort-conversation-during-low-back-treatment",
+        "category": "pain",
+        "title": "파주 허리 통증 한의원 | 치료 중 들은 식사 이야기",
+        "excerpt": "허리 통증으로 내원한 환자가 식사와 소화의 변화를 이야기한 진료실 대화를 원문에 맞춰 정리했습니다.",
+        "takeaways": [
+          "원문은 허리 통증으로 꾸준히 내원하던 한 환자의 대화를 소개합니다.",
+          "환자가 표현한 식사와 소화의 느낌을 진료실 이야기로 담았습니다.",
+          "아픈 부위와 몸 전체의 상태를 함께 살피려는 원장의 관점을 정리했습니다."
+        ],
+        "sections": [
+          {
+            "heading": "허리 때문에 왔는데 식사 이야기를 꺼내셨습니다",
+            "paragraphs": [
+              "만성적인 허리 통증으로 몇 주째 내원하며 침과 추나 치료를 받던 환자가 있었습니다. 원문은 이 환자가 어느 날 치료를 마친 뒤 침상에서 내려와 밝은 얼굴로 꺼낸 이야기를 소개합니다. 허리가 아파 진료받으러 왔는데, 최근에는 밥맛도 좋아지고 평소 느끼던 소화의 불편함도 덜하다는 말이었습니다.",
+              "환자는 허리에 침을 맞았는데 왜 속이 편안하게 느껴지는지 궁금해했습니다. 허리의 불편함 때문에 시작한 진료가 식사와 소화에 관한 대화로 이어진 상황입니다. 원문에서 소개하는 것은 이처럼 환자가 진료 중 자신의 몸에서 느끼는 변화를 말한 한 장면입니다."
+            ]
+          },
+          {
+            "heading": "등·허리와 소화를 따로 생각하던 질문",
+            "paragraphs": [
+              "원문은 등과 허리의 통증, 위장의 소화불량을 서로 별개의 문제로 생각하기 쉽다고 이야기합니다. 진료과가 나뉘어 있다는 점도 함께 언급합니다. 환자의 질문을 계기로 원장은 몸을 여러 부분이 이어진 하나의 전체로 바라보는 한의학적 관점을 설명합니다.",
+              "아픈 부위 하나만 떼어놓고 보기보다 몸 전체의 조화와 균형을 살피겠다는 것이 원문에서 전하는 진료의 태도입니다. 허리에서 시작한 대화 속에 식사 때의 느낌과 속의 불편함이 함께 나온다는 점에 귀 기울이는 이야기입니다."
+            ]
+          },
+          {
+            "heading": "환자가 들려주는 몸의 변화에 귀 기울입니다",
+            "paragraphs": [
+              "원문에서 원장은 환자가 들려주는 몸 전체의 이야기에 귀 기울이며 진료하겠다고 말합니다. 허리 통증을 치료받는 동안 식사나 소화에 관해 어떤 느낌이 들었는지도 대화의 일부로 담은 것입니다. 이 글은 진료실에서 환자가 표현한 경험과 원장이 그 말을 듣는 관점을 정리한 이야기입니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224275269869",
+        "source_title": "허리 고치러 왔는데, 소화도 잘 돼요 치료잘하는 파주한의원",
+        "published_date": "2026-05-10",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 715,
+      "heading_characters": 68,
+      "total_characters": 783,
+      "source_sha256": "eba75fb83e30ee05700432894dd3b72bb2b7c22efc8ed59eeb4e59926a5751eb",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224275269869.html",
+      "sections_support": [
+        {
+          "heading": "허리 때문에 왔는데 식사 이야기를 꺼내셨습니다",
+          "paragraph_support": [
+            [
+              8,
+              10,
+              12
+            ],
+            [
+              2,
+              6,
+              12,
+              37,
+              59
+            ]
+          ]
+        },
+        {
+          "heading": "등·허리와 소화를 따로 생각하던 질문",
+          "paragraph_support": [
+            [
+              23,
+              25,
+              27
+            ],
+            [
+              2,
+              47,
+              49
+            ]
+          ]
+        },
+        {
+          "heading": "환자가 들려주는 몸의 변화에 귀 기울입니다",
+          "paragraph_support": [
+            [
+              2,
+              57,
+              59
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "원문에 실제 소개된 한 환자의 주관적 대화만 유지했습니다. 허리 근육이 자율신경을 눌러 소화불량을 만들고 침·추나로 이를 해결한다는 인과 기전, 우연이 아니라는 확정, 소화 개선의 일반적인 치료효과는 옮기지 않았습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224275269869",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "3d68fc0377a0935ecd2f1fea3f3030c5affd8238200324bd14925b5466cf4e2e"
+      }
+    },
+    {
+      "source_id": "naver-224222337076",
+      "article": {
+        "slug": "pharmacopuncture-for-accident-pain-and-associated-discomfort",
+        "category": "accident",
+        "title": "파주 교통사고 약침 한의원 | 통증과 몸 상태를 함께",
+        "excerpt": "교통사고 뒤 약침을 소개하는 원문의 통증·동반 불편함·시술과 개별 진료 내용을 정리했습니다.",
+        "takeaways": [
+          "사고 뒤 목·어깨·허리의 통증과 다른 불편함을 함께 소개합니다.",
+          "약침은 한약재에서 정제한 성분을 통증 부위에 주입하는 방식으로 설명됩니다.",
+          "개개인의 증상과 체질을 살펴 시술하는 원문의 진료 구성을 담았습니다."
+        ],
+        "sections": [
+          {
+            "heading": "사고 직후와 이후의 불편함을 함께 봅니다",
+            "paragraphs": [
+              "원문은 사고 직후에는 괜찮았는데 시간이 지나 목과 어깨, 허리의 통증을 느끼는 상황에서 시작합니다. 두통과 불면처럼 통증 이외의 불편함이 함께 나타나는 경우도 소개합니다. 교통사고 이후 몸에서 느끼는 여러 변화를 살피며 약침 진료를 설명하는 글입니다.",
+              "교통사고는 몸의 충격뿐 아니라 심리적인 충격을 동반하는 상황으로도 설명됩니다. 원문에는 두통과 어지럼증, 소화의 불편함, 잠을 못 자거나 불안한 느낌 등이 나옵니다. 오성한의원은 이런 불편함과 환자의 몸 상태를 함께 살피는 진료를 소개합니다."
+            ]
+          },
+          {
+            "heading": "약침을 어떤 방식으로 사용하는지 설명합니다",
+            "paragraphs": [
+              "약침은 한약재에서 정제한 성분을 통증 부위에 직접 주입하는 치료로 소개합니다. 원문은 사고 뒤 긴장한 근육과 인대, 통증과 염증을 다루기 위해 약침을 설명합니다. 한약재 성분을 사용하는 시술 방식과 일반 침 치료에 더해 고려하는 진료의 맥락을 담고 있습니다.",
+              "원문은 통증만 잠시 가리는 일보다 손상 뒤의 회복 과정과 몸의 긴장을 함께 다루려는 취지를 이야기합니다. 한의학적으로는 어혈과 기혈순환을 살피는 관점을 소개합니다. 증상이 나타난 부위와 전신의 불편함을 함께 설명하는 내용입니다."
+            ]
+          },
+          {
+            "heading": "개인의 증상과 체질을 살펴 시술합니다",
+            "paragraphs": [
+              "오성한의원은 환자 개개인의 증상과 체질에 맞춘 약침 진료를 소개합니다. 통증이 있는 곳에 어떤 방식으로 시술하는지 설명하며, 약침액은 한약재를 정제한 것으로 안내합니다. 원문은 사고 치료를 받는 과정에서 약침을 처음 접하는 환자의 이야기도 담고 있습니다.",
+              "그 뒤 교통사고와 무관한 일반 진료에서도 약침을 다시 선택하는 경우가 있다는 설명으로 이어집니다. 이 글은 원문에 소개된 시술 방식과 진료의 구성을 정리한 것입니다. 파주 봉일천에서 사고 뒤 통증과 다른 불편함이 이어진다면 현재 몸 상태와 약침에 관한 궁금한 점을 상담해 보실 수 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224222337076",
+        "source_title": "파주 교통사고 약침이 좋은 이유 5가지, 봉일천 오성한의원",
+        "published_date": "2026-03-31",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 850,
+      "heading_characters": 65,
+      "total_characters": 915,
+      "source_sha256": "7bc8bf1443405b7de5e77d05494198bf010b441397f8da460fd6025c3841c032",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224222337076.html",
+      "sections_support": [
+        {
+          "heading": "사고 직후와 이후의 불편함을 함께 봅니다",
+          "paragraph_support": [
+            [
+              9,
+              11
+            ],
+            [
+              59,
+              61
+            ]
+          ]
+        },
+        {
+          "heading": "약침을 어떤 방식으로 사용하는지 설명합니다",
+          "paragraph_support": [
+            [
+              25,
+              27,
+              29,
+              31,
+              35
+            ],
+            [
+              44,
+              48,
+              52,
+              54,
+              63
+            ]
+          ]
+        },
+        {
+          "heading": "개인의 증상과 체질을 살펴 시술합니다",
+          "paragraph_support": [
+            [
+              31,
+              85,
+              100,
+              104,
+              106
+            ],
+            [
+              93,
+              108
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "약침의 우월한 속도·즉각적 효과·조직 및 신경 재생·면역 강화·장기 치료의 무해성·일률적 무료 보장·재선택률을 효과 입증으로 쓰는 표현은 제외했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224222337076",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "0f5431ad4d983efe54fd2191799ac3d872776002948c7ef370000cc4eac8a114"
+      }
+    },
+    {
+      "source_id": "naver-224208793921",
+      "article": {
+        "slug": "knee-aching-on-rainy-days-and-treatment-perspective",
+        "category": "pain",
+        "title": "파주 무릎 통증 한의원 | 비 오는 날 쑤신다고 느낄 때",
+        "excerpt": "비 소식과 함께 무릎이 쑤신다는 환자의 표현, 한의학적 관점과 진료 구성을 원문에 맞춰 정리했습니다.",
+        "takeaways": [
+          "비 소식이 있을 때 무릎의 쑤심을 이야기하는 진료실 상황을 소개합니다.",
+          "무겁고 묵직하거나 콕콕 찌르는 느낌 등 통증 표현을 담았습니다.",
+          "원문에 있는 침·온열·약침 치료의 구성을 정리했습니다."
+        ],
+        "sections": [
+          {
+            "heading": "비가 오려는 날 무릎이 더 쑤신다는 말",
+            "paragraphs": [
+              "“내일 비 오려나 봐요. 무릎이 벌써 쑤시는 게 심하네요.” 원문은 비 소식이 있기 전이나 장마철에 진료실에서 듣는 이런 말로 시작합니다. 환자가 날씨와 함께 느끼는 무릎의 불편함을 이야기하는 내용입니다. 익숙한 증상이라며 넘기던 무릎의 쑤심을 진료실에서 설명하는 상황입니다.",
+              "여기서 쑤신다는 말은 날카롭게 베이는 느낌과는 다른 표현으로 소개됩니다. 젖은 솜처럼 무겁거나 속을 콕콕 찌르는 느낌, 묵직하게 파고드는 불쾌함 등이 원문에 나옵니다. 같은 무릎 통증이라도 환자가 어떤 느낌을 말하는지 구체적으로 담아낸 대목입니다."
+            ]
+          },
+          {
+            "heading": "무겁고 정체된 느낌을 설명하는 한의학적 관점",
+            "paragraphs": [
+              "원문은 이런 불편함을 한의학의 비증 중 습이라는 개념으로 설명합니다. 무겁고 정체되는 느낌을 기혈순환을 살피는 관점과 연결하는 내용입니다. 환자가 날씨와 함께 이야기하는 쑤심과 몸의 무거움을 한의학적으로 바라보는 설명입니다.",
+              "치료 구성으로는 침과 뜸, 온열 요법, 약침을 소개합니다. 침은 기혈의 흐름을 살피는 치료로, 뜸과 온열 요법은 무릎 주변에 온기를 전하는 방식으로 설명합니다. 약침도 염증과 통증을 다루려는 진료의 구성에 포함해 안내합니다."
+            ]
+          },
+          {
+            "heading": "익숙한 쑤심도 진료실에서 이야기합니다",
+            "paragraphs": [
+              "원문은 비가 올 때마다 느끼는 무릎 통증을 나이가 들어서 어쩔 수 없는 일이라고만 여기지 말자는 이야기로 마무리합니다. 무겁고 쑤시는 느낌이 반복된다면 평소에 어떻게 불편했는지 이야기해 보실 수 있습니다. 파주 봉일천 오성한의원은 환자가 표현하는 무릎의 통증을 듣고 진료하는 취지를 담고 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224208793921",
+        "source_title": "비가 오면 무릎이 쑤신 이유, 파주 오성한의원이 알려드립니다",
+        "published_date": "2026-03-19",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 708,
+      "heading_characters": 65,
+      "total_characters": 773,
+      "source_sha256": "8a54879ab5f39aa98ff7a5b4761559c299cac9e0f4f92bbd47c6d20a0108ca9f",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224208793921.html",
+      "sections_support": [
+        {
+          "heading": "비가 오려는 날 무릎이 더 쑤신다는 말",
+          "paragraph_support": [
+            [
+              3,
+              5,
+              88
+            ],
+            [
+              39,
+              49,
+              51
+            ]
+          ]
+        },
+        {
+          "heading": "무겁고 정체된 느낌을 설명하는 한의학적 관점",
+          "paragraph_support": [
+            [
+              43,
+              45,
+              74
+            ],
+            [
+              64,
+              72,
+              78,
+              90
+            ]
+          ]
+        },
+        {
+          "heading": "익숙한 쑤심도 진료실에서 이야기합니다",
+          "paragraph_support": [
+            [
+              60,
+              84,
+              94
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "기압으로 관절이 팽창하거나 습도가 관절 수분 배출을 막는다는 확정적 인과 기전, 날씨 통증을 관절 건강의 진단으로 쓰는 표현, 즉각적 치료효과와 재발 방지 보장은 제외했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224208793921",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "66b18808497d55b060015bed150cb5a3a2e9f93e9e880842f49d047aee99b072"
+      }
+    },
+    {
+      "source_id": "naver-224196877509",
+      "article": {
+        "slug": "digestive-discomfort-and-individual-damjeok-herbal-consultation",
+        "category": "herbal",
+        "title": "파주 소화불량 한의원 | 담적을 살피는 한약 상담",
+        "excerpt": "검사 뒤에도 느끼는 명치의 답답함과 더부룩함, 진맥과 맞춤 한약을 설명하는 원문을 정리했습니다.",
+        "takeaways": [
+          "명치가 꽉 막히거나 조금 먹어도 배부른 느낌 등 환자의 표현을 소개합니다.",
+          "원문은 소화 상태를 담적이라는 한의학적 관점에서 살핍니다.",
+          "보약을 고르기 전에 소화의 불편함과 현재 상태를 상담하는 내용을 담았습니다."
+        ],
+        "sections": [
+          {
+            "heading": "검사는 괜찮다는데 속은 답답할 때",
+            "paragraphs": [
+              "원문은 내시경에서 이상이 없다는 말을 들었는데도 소화가 불편하다는 환자의 이야기로 시작합니다. 명치 끝에 돌덩이가 얹힌 듯하거나 물만 마셔도 배가 빵빵하고 가스가 찬다고 표현합니다. 속이 메스껍고 머리까지 아파 일상이 힘들다는 말도 나옵니다.",
+              "배는 고픈데 한두 숟가락만 먹어도 꽉 막힌 느낌이 들거나, 아침에 입이 쓰고 텁텁하다고 호소하는 경우도 소개됩니다. 원문은 이런 소화의 불편함을 한의학의 담적이라는 관점에서 설명합니다. 증상을 어떤 말로 표현하는지와 일상에서 느끼는 답답함을 함께 담은 글입니다."
+            ]
+          },
+          {
+            "heading": "보약을 찾기 전 소화 상태를 이야기합니다",
+            "paragraphs": [
+              "기력이 떨어졌다고 느끼면 보약부터 알아보는 분도 있습니다. 원문에서 원장은 이때 소화기의 상태를 먼저 살피는 순서를 강조합니다. 좋은 약재를 고르는 일에 앞서 현재 속이 얼마나 불편한지, 음식이 들어간 뒤 어떤 느낌이 드는지를 함께 살피는 진료의 취지입니다.",
+              "같은 더부룩함이라도 원문은 스트레스와 선천적인 비위 허약, 식습관 등을 나누어 이야기합니다. 환자의 맥과 체질을 살피고 그날의 몸 상태에 맞게 약재를 구성하는 맞춤 조제를 설명합니다. 한 가지 소화제처럼 일률적으로 소개하기보다 개별 상태를 고려하는 내용입니다."
+            ]
+          },
+          {
+            "heading": "답답한 속을 구체적으로 표현해 보세요",
+            "paragraphs": [
+              "오성한의원은 진맥과 맞춤 조제를 한약 진료의 중요한 과정으로 소개합니다. 명치의 묵직함과 가스, 조금만 먹어도 막히는 느낌처럼 환자가 전하는 불편함을 바탕으로 현재 상태를 살피는 이야기입니다. 단순히 체질이라고 여기며 넘기던 소화의 고민을 진료실에서 설명하는 맥락입니다.",
+              "파주 봉일천에서 속의 답답함과 식사의 불편함이 이어진다면 본인이 느끼는 증상과 몸 상태를 상담해 보실 수 있습니다. 원문은 소화와 입맛의 불편함을 듣고 현재 상태에 맞는 한약을 구성하는 오성한의원의 진료를 소개합니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224196877509",
+        "source_title": "파주 약잘짓는 한의원 , 담적이 문제입니다",
+        "published_date": "2026-03-02",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 842,
+      "heading_characters": 60,
+      "total_characters": 902,
+      "source_sha256": "a6677ddad7cd6f657568f761491f9bb7f10ee14bac0c98ebc6783c1ced06ca36",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224196877509.html",
+      "sections_support": [
+        {
+          "heading": "검사는 괜찮다는데 속은 답답할 때",
+          "paragraph_support": [
+            [
+              1,
+              8,
+              10,
+              12
+            ],
+            [
+              14,
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "heading": "보약을 찾기 전 소화 상태를 이야기합니다",
+          "paragraph_support": [
+            [
+              23,
+              25,
+              35
+            ],
+            [
+              61,
+              63,
+              65,
+              67,
+              69
+            ]
+          ]
+        },
+        {
+          "heading": "답답한 속을 구체적으로 표현해 보세요",
+          "paragraph_support": [
+            [
+              8,
+              73,
+              79
+            ],
+            [
+              3,
+              18,
+              31,
+              42,
+              67,
+              73,
+              85,
+              87
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "위장 외벽의 노폐물을 진맥으로 확인한다는 주장·독소 배출·환자 후기를 효과 입증으로 쓰는 표현은 제외했습니다. 실제 증상 표현과 전통적 관점·진맥·맞춤 조제를 유지했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224196877509",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "6ea8cfc589c866c951f57a2f8d72153430cd600fe19010d12582189852fc3b5b"
+      }
+    },
+    {
+      "source_id": "naver-224159356506",
+      "article": {
+        "slug": "feeling-lighter-after-cupping-and-follow-up-care",
+        "category": "treatment",
+        "title": "파주 부항 한의원 | 치료 뒤 느끼는 가벼움과 관리",
+        "excerpt": "부항 뒤 몸이 가볍다고 느끼는 환자의 표현, 병행 치료와 자국·휴식 안내를 원문에 맞춰 정리했습니다.",
+        "takeaways": [
+          "몸이 시원하거나 답답함이 풀린 느낌이라는 환자의 표현에서 시작합니다.",
+          "원문은 근육의 긴장과 순환을 살피며 부항·침·약침을 함께 소개합니다.",
+          "자국의 개인차와 무리한 활동을 피하고 쉬는 내용을 안내합니다."
+        ],
+        "sections": [
+          {
+            "heading": "시원하다거나 몸이 가볍다는 표현",
+            "paragraphs": [
+              "부항 치료를 처음 받은 뒤 몸이 시원하거나 답답했던 부분이 풀린 느낌이라고 말씀하는 분이 있습니다. 원문은 이런 환자의 표현에서 시작합니다. 오래 피로하고 몸이 무겁다고 느끼던 분이 치료 뒤 한결 가벼운 느낌을 이야기하는 경우도 소개합니다.",
+              "목과 어깨, 등과 허리처럼 평소 긴장이 쌓이는 부위가 원문에 나옵니다. 어떤 분은 움직임이 편해졌다고, 어떤 분은 숨이 한결 편해진 느낌이라고 표현하기도 합니다. 원문은 뻐근함과 몸의 무거움을 근육의 긴장과 순환을 살피는 관점에서 설명합니다."
+            ]
+          },
+          {
+            "heading": "부항과 함께 소개하는 침·약침 치료",
+            "paragraphs": [
+              "부항은 피부를 당기는 방식의 치료로 설명됩니다. 일부 환자는 피를 빼주는 치료라고 표현하기도 합니다. 원문은 부항뿐 아니라 침과 약침을 함께 진행하는 진료 구성을 소개하며, 근육의 긴장과 통증을 살피는 내용을 담고 있습니다.",
+              "침은 근육의 과한 긴장을 다루고 약침은 염증이나 통증을 관리하려는 치료로 안내합니다. 부항을 단독으로 소개하는 데서 그치지 않고, 환자가 느끼는 무거움과 답답함을 여러 치료와 함께 살펴보는 진료의 맥락입니다."
+            ]
+          },
+          {
+            "heading": "자국의 차이와 치료 뒤의 휴식",
+            "paragraphs": [
+              "원문은 부항 뒤 자국이 며칠 남을 수 있고 색과 지속 기간에는 개인차가 있다고 설명합니다. 치료 뒤에는 과한 활동을 잠시 피하고 충분히 쉬는 내용을 안내합니다. 몸에서 느끼는 변화와 함께 치료 후의 일상도 살펴보는 내용입니다.",
+              "쉬어도 개운하지 않고 몸이 무겁거나 통증과 답답함이 반복된다면 현재 상태를 이야기해 보실 수 있습니다. 파주 봉일천 오성한의원은 부항과 침·약침 치료를 소개하며, 피로와 몸의 무거움을 느끼는 환자의 상담을 안내합니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224159356506",
+        "source_title": "부항 후 몸이 더 가벼운 이유, 파주 부항해주는 오성한의원",
+        "published_date": "2026-02-22",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 757,
+      "heading_characters": 52,
+      "total_characters": 809,
+      "source_sha256": "3df405e58ddc2602e1e93b3eea732d53238817ad963231d432872a205bff101b",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224159356506.html",
+      "sections_support": [
+        {
+          "heading": "시원하다거나 몸이 가볍다는 표현",
+          "paragraph_support": [
+            [
+              7,
+              11,
+              13,
+              87
+            ],
+            [
+              46,
+              48,
+              56,
+              58
+            ]
+          ]
+        },
+        {
+          "heading": "부항과 함께 소개하는 침·약침 치료",
+          "paragraph_support": [
+            [
+              31,
+              37,
+              64
+            ],
+            [
+              70,
+              74,
+              83
+            ]
+          ]
+        },
+        {
+          "heading": "자국의 차이와 치료 뒤의 휴식",
+          "paragraph_support": [
+            [
+              98,
+              100,
+              104,
+              106
+            ],
+            [
+              110,
+              112,
+              120,
+              122
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "노폐물 배출·혈류 정체를 원인으로 확정하는 기전과 병행 치료의 우월성·효과 지속 보장은 제외했습니다. 실제 환자 표현과 치료·자국·휴식 안내를 유지했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224159356506",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "ac8f55ef92ac5a53029eb6b8a2ad9b9f05721bbc0c529a1bf9a41613e0ee764a"
+      }
+    },
+    {
+      "source_id": "naver-224153394191",
+      "article": {
+        "slug": "changes-after-an-accident-for-wollong-neighbors",
+        "category": "accident",
+        "title": "파주 교통사고 한의원 | 월롱에서 느낀 사고 후 변화",
+        "excerpt": "월롱 생활권의 사고 후 내원과 목·어깨·허리의 뒤늦은 불편함, 진료 구성을 정리했습니다.",
+        "takeaways": [
+          "사고 당일에는 아프지 않았다는 환자의 말에서 시작합니다.",
+          "목의 움직임과 허리·다리 저림, 어깨의 무거움 등 변화를 함께 살핍니다.",
+          "원문은 침·약침·부항·온열 치료와 한약을 소개합니다."
+        ],
+        "sections": [
+          {
+            "heading": "사고 당일에는 안 아팠다는 말씀",
+            "paragraphs": [
+              "원문은 출퇴근길 차량 이동이 많은 월롱 생활권의 사고 후 진료를 소개합니다. 금촌과 봉일천을 오가는 이웃 중에는 사고를 겪고도 이 정도면 괜찮겠지 하며 내원을 미루는 분이 있다고 이야기합니다. 진료실에서는 분명 사고 당일에는 아프지 않았다는 말을 듣기도 합니다.",
+              "사고 직후의 긴장과 시간이 지난 뒤 느껴지는 몸 상태가 다를 수 있다는 것이 원문의 설명입니다. 처음에는 크게 의식하지 못했던 통증이 긴장이 풀린 뒤 드러나는 상황을 이야기합니다. 사고를 수습하느라 바빠 몸 상태를 살필 여유가 적었던 경우도 함께 소개합니다."
+            ]
+          },
+          {
+            "heading": "목·어깨·허리와 함께 느끼는 증상",
+            "paragraphs": [
+              "원문에는 자고 일어났을 때 목이 잘 돌아가지 않는 느낌, 허리에서 다리까지 이어지는 저림, 어깨에 돌덩이를 얹은 듯한 묵직함이 나옵니다. 두통이나 어지럼증도 함께 언급합니다. 이런 표현을 통해 사고 직후와 이후에 몸에서 어떤 변화가 있었는지 살펴보는 내용입니다.",
+              "월롱에서 봉일천으로 진료받으러 오는 환자를 위해 오성한의원은 침과 약침, 부항, 전자뜸, 맞춤 한약 등을 소개합니다. 원문은 사고 전의 일상으로 돌아가는 것을 진료의 목표로 설명하며, 목과 어깨·허리에서 느끼는 통증과 몸 상태를 함께 다루는 치료 구성을 안내합니다."
+            ]
+          },
+          {
+            "heading": "원문에 소개된 치료와 조제 과정",
+            "paragraphs": [
+              "침과 약침은 경직된 근육과 통증을 다루기 위해 사용하는 치료로 설명됩니다. 부항과 전자뜸은 한의학적으로 어혈과 혈행을 살피는 관점에서 소개합니다. 맞춤 한약은 원장이 직접 약재를 검수해 달이는 과정으로 안내하며, 사고 뒤 불편해진 상태를 진료하는 구성에 포함합니다.",
+              "원문은 지금 크게 아프지 않다고 느끼는 것과 이후의 몸 상태가 같지만은 않을 수 있다는 이야기로 마무리합니다. 월롱 생활권에서 사고 뒤 새로 느껴지는 통증이나 저림이 있다면 현재의 불편함을 이야기해 보실 수 있습니다. 오성한의원은 눈에 잘 보이지 않는 통증도 듣고 진료하겠다는 취지를 담고 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224153394191",
+        "source_title": "월롱 교통사고 한의원 치료, 사고 직후 괜찮다고 방치하면 손해인 이유",
+        "published_date": "2026-01-28",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 899,
+      "heading_characters": 52,
+      "total_characters": 951,
+      "source_sha256": "a03c536802e054dd5f05bb3ac4b54062bbff6134d88eef1fa45f421d8593e395",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224153394191.html",
+      "sections_support": [
+        {
+          "heading": "사고 당일에는 안 아팠다는 말씀",
+          "paragraph_support": [
+            [
+              3,
+              5,
+              9,
+              15
+            ],
+            [
+              21,
+              23,
+              39
+            ]
+          ]
+        },
+        {
+          "heading": "목·어깨·허리와 함께 느끼는 증상",
+          "paragraph_support": [
+            [
+              25,
+              27,
+              29,
+              31
+            ],
+            [
+              61
+            ]
+          ]
+        },
+        {
+          "heading": "원문에 소개된 치료와 조제 과정",
+          "paragraph_support": [
+            [
+              63,
+              65,
+              67
+            ],
+            [
+              61,
+              69,
+              71
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "뒤늦은 통증을 만성화로 단정하거나 치료 지연의 손해·회복기간의 배수·21일 보험 보장을 주장하는 대목은 제외했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224153394191",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "5b78a945081e2ab3d15aff589945084ad59870bfe449319fa30abaeca976bcbc"
+      }
+    },
+    {
+      "source_id": "naver-224152143944",
+      "article": {
+        "slug": "accident-care-near-sangjiseok-and-bongilcheon",
+        "category": "accident",
+        "title": "파주 교통사고 한의원 | 상지석동 이웃의 진료",
+        "excerpt": "상지석동과 봉일천 생활권의 내원, 사고 후 불편함과 원문에 소개된 치료 구성을 정리했습니다.",
+        "takeaways": [
+          "몸이 불편할 때 진료 장소까지의 거리도 고려하는 내용을 담았습니다.",
+          "침·약침, 부항·전자뜸, 맞춤 한약을 나누어 설명합니다.",
+          "원장이 약재를 확인해 달이는 조제 과정도 소개합니다."
+        ],
+        "sections": [
+          {
+            "heading": "가까운 생활권에서 진료 장소를 찾습니다",
+            "paragraphs": [
+              "원문은 봉일천과 가까운 상지석동에서 사고 후 진료를 받으러 오는 이웃의 이야기를 소개합니다. 갑자기 교통사고를 겪으면 몸과 마음이 경직되고, 시간이 지나 목덜미와 허리의 불편함을 더 뚜렷하게 느끼기도 합니다. 이런 상황에서 오성한의원의 치료 구성을 안내하는 내용입니다.",
+              "몸이 아픈 상태에서 병원까지 가는 길이 멀고 복잡하면 진료를 미루게 될 수 있다는 이야기도 나옵니다. 원문은 상지석동 이웃이 봉일천으로 내원하는 생활권과 접근성을 함께 설명합니다. 통증이 있는 상태에서 치료를 이어갈 장소를 고민하는 환자의 일상을 담고 있습니다."
+            ]
+          },
+          {
+            "heading": "침·약침과 부항·전자뜸의 구성",
+            "paragraphs": [
+              "오성한의원은 원문에서 치료를 세 부분으로 나누어 소개합니다. 먼저 침과 약침은 사고 뒤 경직된 근육과 인대, 통증을 다루는 치료로 설명합니다. 약침은 한약재에서 추출한 성분을 사용하는 방식이며, 침과 함께 진료 구성에 포함되어 있습니다.",
+              "두 번째로 부항과 전자뜸을 소개합니다. 원문은 부항을 한의학적으로 어혈과 혈행을 살피는 관점에서 설명하고, 전자뜸은 온기를 전해 몸을 따뜻하게 하는 치료로 안내합니다. 여러 치료의 방식을 나누어 설명하며 사고 후 몸에서 느끼는 불편함을 다루려는 취지를 담습니다."
+            ]
+          },
+          {
+            "heading": "맞춤 한약과 일상 복귀라는 목표",
+            "paragraphs": [
+              "세 번째는 맞춤 한약입니다. 원문은 원장이 약재를 직접 확인하고 정성껏 달이는 과정을 소개합니다. 침과 약침, 부항과 전자뜸에 더해 한약을 함께 설명하면서, 사고 전의 일상으로 돌아가는 것을 진료의 목표로 이야기합니다.",
+              "상지석동에서 찾아온 환자가 가까운 곳에서 진료받는 경험을 이야기하는 대목도 있습니다. 원문은 이웃의 건강을 살피는 한의원이 되고자 한다는 뜻으로 마무리합니다. 퇴근길이나 일상 중 진료를 고민한다면 현재 불편한 부위와 몸 상태, 치료 구성에 관해 상담해 보실 수 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224152143944",
+        "source_title": "상지석동 교통사고 한의원 치료, 공릉천 건너면 오성한의원",
+        "published_date": "2026-01-26",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 847,
+      "heading_characters": 54,
+      "total_characters": 901,
+      "source_sha256": "f6f581f9faaa4a893c06a35df551e28168455121ac84590859815723d3bbf803",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224152143944.html",
+      "sections_support": [
+        {
+          "heading": "가까운 생활권에서 진료 장소를 찾습니다",
+          "paragraph_support": [
+            [
+              3,
+              9,
+              11,
+              13
+            ],
+            [
+              7,
+              13,
+              19,
+              23
+            ]
+          ]
+        },
+        {
+          "heading": "침·약침과 부항·전자뜸의 구성",
+          "paragraph_support": [
+            [
+              1,
+              33
+            ],
+            [
+              37,
+              43
+            ]
+          ]
+        },
+        {
+          "heading": "맞춤 한약과 일상 복귀라는 목표",
+          "paragraph_support": [
+            [
+              45,
+              49,
+              59
+            ],
+            [
+              53,
+              63,
+              65
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "원문의 잘못된 시·구 표기와 최단거리·매일치료·회복속도 보장, 일률적 무료 21일분 및 재생 주장은 제외했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224152143944",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "76646203798a9c7c49d36e297050776dc2d28185f2c0b879294972940a3a1303"
+      }
+    },
+    {
+      "source_id": "naver-224152138426",
+      "article": {
+        "slug": "herbal-consultation-after-an-accident-for-seongseok-neighbors",
+        "category": "accident",
+        "title": "파주 교통사고 한의원 | 성석동 이웃의 한약 상담",
+        "excerpt": "성석동과 봉일천 생활권에서 사고 후 진료와 맞춤 탕약을 상담하는 원문의 이야기를 정리했습니다.",
+        "takeaways": [
+          "원문은 봉일천 생활권을 이용하는 성석동 이웃의 진료를 소개합니다.",
+          "탕약을 통증 부위와 몸 상태에 맞춰 구성하는 과정을 설명합니다.",
+          "치료 중 한약을 다시 문의하는 상황과 약재의 확인·조제를 담았습니다."
+        ],
+        "sections": [
+          {
+            "heading": "성석동과 봉일천 생활권의 사고 후 진료",
+            "paragraphs": [
+              "원문은 파주 봉일천과 가까운 성석동 생활권의 교통사고 진료를 소개합니다. 성석동 이웃 중에는 평소 봉일천을 익숙하게 이용하고, 갑작스러운 사고 뒤에도 봉일천의 진료 장소를 찾는 분이 있습니다. 오성한의원에서 어떤 진료와 한약 상담을 하는지 설명하는 글입니다.",
+              "사고 뒤에는 목덜미가 뻐근하거나 어깨가 결리고 허리가 아픈 불편함을 이야기합니다. 원문은 이런 몸 상태를 한의학적으로 어혈을 살피는 관점에서 설명합니다. 오성한의원은 환자의 체질과 몸 상태에 맞춘 진료를 소개하며, 한약을 그 구성 중 하나로 안내합니다."
+            ]
+          },
+          {
+            "heading": "통증 부위와 신체 상태에 맞춘 탕약",
+            "paragraphs": [
+              "원문은 맞춤 한약을 기성 약과 구분해 설명합니다. 환자가 느끼는 통증 부위와 현재의 신체 상태를 살펴 조제하는 탕약이라는 뜻입니다. 사고 후 진료에서 한약을 상담할 때에는 어떤 약을 어떻게 구성하는지 이해하는 과정도 함께 담겨 있습니다.",
+              "처음에는 침 치료를 받다가 나중에 한약 처방을 문의하는 환자의 이야기도 원문에 나옵니다. 진료를 이어가는 동안 불편함이 계속되면 한약에 관해 다시 질문하는 상황입니다. 원문은 이런 상담 경험과 함께 침·물리치료, 한약을 진료 안에서 함께 소개합니다."
+            ]
+          },
+          {
+            "heading": "약재를 살피고 정성껏 조제합니다",
+            "paragraphs": [
+              "오성한의원은 환자를 위해 원장이 약재를 직접 확인하고 정성을 다해 조제한다고 설명합니다. 성석동에서 믿고 찾아오는 분에게 보답하려는 마음으로 약재와 조제 과정을 관리한다는 내용입니다. 한약을 일률적인 한 종류로 소개하기보다 개인의 통증과 몸 상태를 살피는 맥락을 담았습니다.",
+              "원문은 이웃을 가족처럼 생각하며 통증을 살피겠다는 이야기로 마무리합니다. 성석동 생활권에서 사고 뒤 한약 상담을 고민한다면 현재 불편함과 치료 중의 궁금한 점을 이야기해 보실 수 있습니다. 봉일천 오성한의원에서는 맞춤 조제와 사고 후 진료의 구성을 안내하고 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224152138426",
+        "source_title": "성석동 교통사고 한의원 , 오성 한의원을 찾는 이유",
+        "published_date": "2026-01-23",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 858,
+      "heading_characters": 57,
+      "total_characters": 915,
+      "source_sha256": "9572868c78b1dd78c1b322b29200bc976e4f91a7f5262533c50bfe6eac90bd13",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224152138426.html",
+      "sections_support": [
+        {
+          "heading": "성석동과 봉일천 생활권의 사고 후 진료",
+          "paragraph_support": [
+            [
+              3,
+              5,
+              7
+            ],
+            [
+              21,
+              23
+            ]
+          ]
+        },
+        {
+          "heading": "통증 부위와 신체 상태에 맞춘 탕약",
+          "paragraph_support": [
+            [
+              35
+            ],
+            [
+              41,
+              43,
+              49
+            ]
+          ]
+        },
+        {
+          "heading": "약재를 살피고 정성껏 조제합니다",
+          "paragraph_support": [
+            [
+              35,
+              57
+            ],
+            [
+              59,
+              63
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "일률적 무료·21일 처방, 빠른 회복 후기와 완치·후유증 예방 보장은 제외했습니다. 원문의 지역 내원·처방 구성·상담을 유지했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224152138426",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "d62d68525920eaf009bba579c0411690e71931d055733768beed8282aa3cbc23"
+      }
+    },
+    {
+      "source_id": "naver-224152135477",
+      "article": {
+        "slug": "accident-symptom-changes-and-care-for-seolmun-neighbors",
+        "category": "accident",
+        "title": "파주 교통사고 한의원 | 설문동 이웃의 통증 변화",
+        "excerpt": "설문동 생활권에서 사고 직후와 이후의 통증 변화를 느끼는 상황, 진료 구성을 정리했습니다.",
+        "takeaways": [
+          "처음에는 뒷목만 뻐근하다가 다음 날 허리가 불편하다는 이야기를 소개합니다.",
+          "사고 뒤 긴장이 풀린 다음의 몸 상태도 함께 살핍니다.",
+          "원문에 소개된 침·약침·부항·온열 치료와 한약을 정리했습니다."
+        ],
+        "sections": [
+          {
+            "heading": "익숙한 생활권에서 진료를 고민할 때",
+            "paragraphs": [
+              "설문동 이웃 중에는 장을 보거나 외출할 때 봉일천 생활권을 자주 이용하는 분이 있습니다. 하지만 갑자기 교통사고를 당하면 어디에서 진료받을지 고민하게 됩니다. 원문은 이런 상황에서 가까운 진료 장소와 사고 뒤의 몸 상태를 함께 살펴보는 이야기로 시작합니다.",
+              "사고 당시에는 뒷목만 조금 뻐근했는데 자고 일어난 뒤 허리가 많이 아프다는 환자의 말도 나옵니다. 처음 느낀 부위와 시간이 지난 뒤 불편해진 부위가 다를 수 있다는 사례입니다. 원문은 당일에는 크게 의식하지 못했던 통증이 이후에 뚜렷해지는 상황을 설명합니다."
+            ]
+          },
+          {
+            "heading": "사고 뒤의 긴장과 이후의 몸 상태",
+            "paragraphs": [
+              "사고 직후에는 몸이 긴장한 상태라 통증을 충분히 느끼지 못할 수 있습니다. 원문은 긴장이 풀린 뒤 새로 느껴지는 불편함을 함께 살펴보는 내용입니다. 바쁘거나 참을 만하다는 이유로 진료를 미루는 환자의 이야기도 소개하며, 현재 몸 상태를 확인하는 데 무게를 둡니다.",
+              "오성한의원은 이웃이 일상으로 돌아가는 것을 진료의 목표로 이야기합니다. 원문에 소개된 구성은 약침과 침, 부항, 전자뜸, 맞춤 한약입니다. 약침은 한약재의 성분을 통증 부위에 주입하는 방식으로 설명하고, 침은 사고 뒤 굳은 근육과 인대의 긴장을 다루는 치료로 소개합니다."
+            ]
+          },
+          {
+            "heading": "여러 치료와 맞춤 조제를 소개합니다",
+            "paragraphs": [
+              "원문은 부항을 한의학적으로 어혈을 다루는 관점에서 설명합니다. 전자뜸은 냄새와 연기 없이 온열감을 전달하는 치료로 소개합니다. 한약은 원장이 약재를 직접 엄선해 체질에 맞게 달이는 과정으로 안내하며, 이런 치료를 사고 후 진료의 구성으로 함께 설명합니다.",
+              "설문동에서 찾아오는 이웃에게 원문은 지금 참을 만하다고 느끼는 상태와 이후의 몸 상태를 함께 생각해 보자고 이야기합니다. 봉일천에서 진료받는 생활권과 함께 환자의 일상 복귀를 살피는 내용입니다. 사고 뒤 뒷목과 허리 등에서 불편함을 느낀다면 그 변화를 진료실에서 이야기해 보실 수 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224152135477",
+        "source_title": "설문동 교통사고 한의원, 오성한의원이 있습니다",
+        "published_date": "2026-01-20",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 889,
+      "heading_characters": 56,
+      "total_characters": 945,
+      "source_sha256": "676134c8be48de63cd5ec2bc380066787e10d278a3642bbca66f8f7e2d8ccd5a",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224152135477.html",
+      "sections_support": [
+        {
+          "heading": "익숙한 생활권에서 진료를 고민할 때",
+          "paragraph_support": [
+            [
+              3,
+              5,
+              7
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        },
+        {
+          "heading": "사고 뒤의 긴장과 이후의 몸 상태",
+          "paragraph_support": [
+            [
+              19,
+              29
+            ],
+            [
+              43,
+              45,
+              47
+            ]
+          ]
+        },
+        {
+          "heading": "여러 치료와 맞춤 조제를 소개합니다",
+          "paragraph_support": [
+            [
+              49,
+              51,
+              53
+            ],
+            [
+              1,
+              61,
+              65,
+              69
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "치료 지연이 디스크로 진행한다는 단정·치료권리 상실의 공포·일률적 무료 21일분·독소 배출과 조직 재생 기전은 제외했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224152135477",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "f89b8597382c197afcf3250ba035eff36aa8b065e47c777ccf2fcedc60129c86"
+      }
+    },
+    {
+      "source_id": "naver-224108128984",
+      "article": {
+        "slug": "morning-swelling-heavy-legs-and-persistent-fatigue",
+        "category": "lifestyle",
+        "title": "파주 피로 한의원 | 아침의 붓기와 무거운 몸",
+        "excerpt": "얼굴의 붓기와 무거운 종아리, 쉬어도 남는 피로를 이야기하는 원문의 진료 상황을 정리했습니다.",
+        "takeaways": [
+          "아침 얼굴의 붓기와 종아리의 무거움, 자고 나도 남는 피로를 함께 소개합니다.",
+          "원문은 몸의 순환과 긴장이라는 한의학적 관점에서 상태를 살핍니다.",
+          "침·약침·부항과 한약을 설명하는 진료 구성을 담았습니다."
+        ],
+        "sections": [
+          {
+            "heading": "아침마다 붓고 하루 종일 무겁다고 느낄 때",
+            "paragraphs": [
+              "원문은 몸의 붓기와 만성 피로를 호소하는 환자의 이야기에서 시작합니다. 아침에 얼굴이 푸석하게 붓고, 종아리가 늘 무거워 걸을 때 힘들거나, 잠을 자도 피로가 그대로 남는다고 표현하는 경우입니다. 붓기 하나만이 아니라 하루 종일 몸이 무거운 느낌과 개운하지 않은 아침을 함께 소개합니다.",
+              "이런 불편함을 느껴도 원래 체질이 그렇다고 생각하며 넘기는 분이 있다고 원문은 이야기합니다. 오성한의원은 환자가 말하는 붓기와 피로를 듣고 몸 상태를 살피는 진료를 소개합니다. 겉으로 느끼는 증상과 일상에서 계속되는 무거움을 함께 이야기하는 맥락입니다."
+            ]
+          },
+          {
+            "heading": "원문이 설명하는 몸의 순환과 긴장",
+            "paragraphs": [
+              "원문은 붓기와 몸의 무거움을 기혈순환을 살피는 한의학적 관점에서 설명합니다. 수면 중에도 몸이 긴장된 느낌이 있는지, 스트레스나 과로가 이어지는지도 함께 소개합니다. 붓기와 피로뿐 아니라 두통이나 소화의 불편함이 함께 나오는 상황도 글에 담겨 있습니다.",
+              "몸이 붓고 피곤할 때 건강식품이나 영양제, 붓기 차 등을 알아보는 경우도 있습니다. 원문은 이런 제품을 시도해도 기대한 변화를 느끼지 못했다는 상황을 소개하며 한의원 진료를 설명합니다. 여러 제품을 찾아보게 되는 환자의 고민과 현재의 불편함을 함께 듣는 내용입니다."
+            ]
+          },
+          {
+            "heading": "침·약침·부항과 한약을 소개합니다",
+            "paragraphs": [
+              "원문에 소개된 진료는 침과 약침, 부항, 환제 형태의 한약입니다. 침은 긴장된 근육을 다루는 치료로 안내하고, 약침과 부항도 붓기와 무거움, 통증을 살피는 진료의 구성으로 소개합니다. 오성한의원에서 몸 상태를 확인하며 사용하는 치료의 종류를 설명하는 대목입니다.",
+              "아침마다 붓고 피로가 계속 남는 느낌이 있다면 지금 어떤 불편함이 이어지는지 이야기해 보실 수 있습니다. 원문은 건강식품을 찾아보던 고민과 붓기·피로를 함께 소개한 뒤, 오성한의원에서 몸 상태를 살펴보자는 내용으로 마무리합니다. 얼굴과 종아리, 수면 뒤 피로처럼 본인이 느끼는 변화를 진료실에서 전하는 이야기입니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224108128984",
+        "source_title": "몸이 붓고 피로가 안 풀려요 파주 조리읍 오성한의원",
+        "published_date": "2025-12-28",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 912,
+      "heading_characters": 59,
+      "total_characters": 971,
+      "source_sha256": "aab5fb58a7af4ca08bbe00fa75198b2c66b6fc4d41aca576acc5fab9c21ea4eb",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224108128984.html",
+      "sections_support": [
+        {
+          "heading": "아침마다 붓고 하루 종일 무겁다고 느낄 때",
+          "paragraph_support": [
+            [
+              5,
+              10,
+              12,
+              14
+            ],
+            [
+              18,
+              37,
+              72
+            ]
+          ]
+        },
+        {
+          "heading": "원문이 설명하는 몸의 순환과 긴장",
+          "paragraph_support": [
+            [
+              24,
+              26,
+              31,
+              34
+            ],
+            [
+              35,
+              37
+            ]
+          ]
+        },
+        {
+          "heading": "침·약침·부항과 한약을 소개합니다",
+          "paragraph_support": [
+            [
+              48,
+              51,
+              58,
+              65
+            ],
+            [
+              10,
+              12,
+              66,
+              68,
+              72
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "붓기의 원인을 하나로 진단하지 않았고 건강식품보다 우월한 효과·즉각적 변화·재발 예방 보장은 제외했습니다. 실제 환자 표현과 원문에 기재된 진료 구성을 유지했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224108128984",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "14c2ade12a811d3cb1782affc53c824790e3cf210da73d36668c9bdfc1cd4831"
+      }
+    },
+    {
+      "source_id": "naver-224107043676",
+      "article": {
+        "slug": "accident-pain-after-normal-xray-and-combined-care",
+        "category": "accident",
+        "title": "파주 교통사고 한의원 | 엑스레이 뒤 남은 통증",
+        "excerpt": "뼈에는 이상이 없다는 설명 뒤에도 목·허리·어깨가 불편한 상황과 원문에 소개된 진료를 정리했습니다.",
+        "takeaways": [
+          "검사 결과와 별개로 환자가 느끼는 통증을 듣는 상황에서 시작합니다.",
+          "원문은 근육과 인대의 불편함을 살피며 진료를 소개합니다.",
+          "침·약침·부항·한약 등 원문에 있는 치료 구성을 정리했습니다."
+        ],
+        "sections": [
+          {
+            "heading": "뼈는 괜찮다는데 왜 아플까요",
+            "paragraphs": [
+              "교통사고 뒤 엑스레이에서 뼈에 이상이 없다는 설명을 들었는데도 통증이 남는 경우가 있습니다. 원문은 이런 환자의 질문에서 시작합니다. 목이나 허리, 어깨까지 뻐근함을 느끼면서 검사는 괜찮다는데 왜 계속 아픈지 궁금해하는 상황입니다.",
+              "검사 뒤 물리치료를 받는 과정에서도 본인은 통증이 심하다고 느낄 수 있습니다. 원문은 환자가 느끼는 불편함과 치료에 대한 궁금증을 소개하며 근육과 인대의 상태를 함께 설명합니다. 엑스레이 결과뿐 아니라 사고 후 남아 있는 통증에 귀 기울이는 진료의 맥락입니다."
+            ]
+          },
+          {
+            "heading": "근육의 긴장과 남아 있는 불편함",
+            "paragraphs": [
+              "원문은 사고 충격에 따른 근육의 긴장과 인대의 미세한 손상을 언급하고, 한의학적으로는 어혈을 살피는 관점도 소개합니다. 오성한의원은 사고 뒤 남는 통증을 듣고 진료하며, 침과 약침, 부항, 한약을 치료 구성으로 설명합니다.",
+              "침은 긴장한 근육을 다루고, 약침은 연부조직의 통증과 염증을 관리하려는 치료로 안내합니다. 부항은 한의학적 어혈과 혈행을 살피는 관점에서 소개합니다. 한약도 사고 뒤 몸 전체의 상태를 함께 관리하려는 진료의 구성으로 설명합니다."
+            ]
+          },
+          {
+            "heading": "현재의 통증과 치료에 관한 궁금증을 듣습니다",
+            "paragraphs": [
+              "원문은 뼈의 검사 결과와 함께 근육·인대에서 느끼는 불편함을 살피는 데 무게를 둡니다. 진료를 받는 동안 통증이 남아 다른 치료를 상담하는 환자의 이야기도 소개합니다. 어떤 치료를 받았는지와 현재 어떤 부분이 여전히 불편한지를 이야기하는 맥락입니다.",
+              "오성한의원은 봉일천과 인근 내유동, 금촌, 운정 생활권의 교통사고 환자 진료를 소개합니다. 엑스레이 설명을 들은 뒤에도 목·허리·어깨의 통증이 이어진다면 지금 느끼는 불편함과 치료에 관한 궁금한 점을 이야기해 보실 수 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224107043676",
+        "source_title": "파주 봉일천한의원 교통사고, 한의원이 좋은 이유",
+        "published_date": "2025-12-17",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 791,
+      "heading_characters": 56,
+      "total_characters": 847,
+      "source_sha256": "b66a7127e690e3ae3e3af8a1128f2c05a2bc4d3c5793af2babc549e2a7be985c",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224107043676.html",
+      "sections_support": [
+        {
+          "heading": "뼈는 괜찮다는데 왜 아플까요",
+          "paragraph_support": [
+            [
+              5,
+              9,
+              13
+            ],
+            [
+              15,
+              17,
+              54
+            ]
+          ]
+        },
+        {
+          "heading": "근육의 긴장과 남아 있는 불편함",
+          "paragraph_support": [
+            [
+              21,
+              32,
+              36,
+              41,
+              46,
+              59
+            ],
+            [
+              34,
+              38,
+              39,
+              43,
+              49
+            ]
+          ]
+        },
+        {
+          "heading": "현재의 통증과 치료에 관한 궁금증을 듣습니다",
+          "paragraph_support": [
+            [
+              51,
+              58,
+              67
+            ],
+            [
+              13,
+              62,
+              64
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "정형외과·물리치료보다 우월하다는 비교, 통증 원인의 일률적 확정, 회복 속도와 치료 후기를 근거로 한 효과 단정은 제외했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224107043676",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "67f36e4e6c4b17ca27f8f9e428503745e74931e70b266cb12e2bf5417d21ee68"
+      }
+    },
+    {
+      "source_id": "naver-224101160142",
+      "article": {
+        "slug": "questions-about-treatment-frequency-and-individual-recovery",
+        "category": "treatment",
+        "title": "파주 침 치료 한의원 | 몇 번 받아야 좋아질까요",
+        "excerpt": "치료 횟수와 회복 속도를 묻는 질문, 급성·만성 통증과 연령·생활 관리에 관한 원문을 정리했습니다.",
+        "takeaways": [
+          "치료 횟수에 대한 답은 사람마다 다를 수 있다는 원문의 관점을 담았습니다.",
+          "갑자기 생긴 통증과 오래 지속된 통증을 구분해 설명합니다.",
+          "무리한 운동을 피하고 수분·휴식 등 생활을 함께 살피는 내용을 소개합니다."
+        ],
+        "sections": [
+          {
+            "heading": "처음 진료받을 때 자주 묻는 질문",
+            "paragraphs": [
+              "한의원에 처음 오면 몇 번쯤 치료받아야 좋아지는지 궁금할 수 있습니다. 원문도 “이거 몇 번 맞으면 좋아질까요?”라는 환자의 질문에서 시작합니다. 감기가 며칠이면 낫는지를 묻는 것처럼, 같은 질문이라도 회복 속도와 경과는 사람마다 조금씩 다르다는 설명입니다.",
+              "원문은 갑자기 허리를 삐끗하거나 목이 뻣뻣해진 경우와 통증이 오래 이어진 경우를 나누어 설명합니다. 오래 지속된 통증은 짧은 기간의 변화만으로 생각하기보다 일정한 기간에 걸쳐 상태를 살피는 맥락입니다."
+            ]
+          },
+          {
+            "heading": "연령에 따른 회복의 차이도 이야기합니다",
+            "paragraphs": [
+              "같은 급성 통증이라도 연세가 있는 분은 회복에 시간이 더 걸릴 수 있다고 원문에서 이야기합니다. 젊은 환자와 연령이 있는 환자를 같은 속도로 생각하지 않는다는 취지입니다. 원장은 환자마다 다른 회복 속도를 존중하며 진료하겠다는 입장을 설명합니다.",
+              "따라서 치료 횟수라는 숫자 하나에만 관심을 두기보다 급하게 생긴 불편함인지, 오랫동안 지속된 상태인지와 회복 과정을 함께 살펴보는 내용입니다. 원문은 빠른 결과만을 좇기보다 좋아진 상태를 오래 유지하는 것을 진료의 목표로 이야기합니다."
+            ]
+          },
+          {
+            "heading": "치료받는 시간과 일상의 관리",
+            "paragraphs": [
+              "원문은 치료 뒤 몸을 따뜻하게 유지하고 수분을 충분히 섭취하는 생활을 소개합니다. 무리한 운동을 피하고 가벼운 스트레칭 정도로 활동을 조절하며, 피로한 날에는 쉬어가는 내용도 함께 안내합니다.",
+              "진료실에서 보내는 시간과 함께 집에서의 생활도 돌아보자는 취지입니다. 오성한의원에서는 현재의 통증과 회복 경과를 살피며 꾸준히 진료한다고 설명합니다. 치료 횟수가 궁금하다면 지금의 불편함과 생활에서 몸에 가는 부담을 함께 이야기해 보실 수 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224101160142",
+        "source_title": "치료 효과는 언제쯤 느껴지나요?파주 봉일천한의원, 오성한의원",
+        "published_date": "2025-12-07",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 770,
+      "heading_characters": 54,
+      "total_characters": 824,
+      "source_sha256": "82bf44155563ac77b0d81c1a5d30802d146603b4f2a7d6c01ebfe3facd223fdc",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224101160142.html",
+      "sections_support": [
+        {
+          "heading": "처음 진료받을 때 자주 묻는 질문",
+          "paragraph_support": [
+            [
+              3,
+              5,
+              6
+            ],
+            [
+              9,
+              11,
+              14
+            ]
+          ]
+        },
+        {
+          "heading": "연령에 따른 회복의 차이도 이야기합니다",
+          "paragraph_support": [
+            [
+              27,
+              49
+            ],
+            [
+              7,
+              47
+            ]
+          ]
+        },
+        {
+          "heading": "치료받는 시간과 일상의 관리",
+          "paragraph_support": [
+            [
+              39,
+              40,
+              41,
+              42
+            ],
+            [
+              44,
+              49
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "1~3회 효과 보장, 치료 후 악화를 정상 회복으로 단정하는 설명, 10대의 우월한 반응 일반화는 제외했습니다. 실제 질문·경과·생활 안내를 유지했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224101160142",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "78c3c81083f60c2c0ba89579799bb9e0714efa1efd52ab18d4bbe0fb449acf61"
+      }
+    },
+    {
+      "source_id": "naver-224098920249",
+      "article": {
+        "slug": "smartphone-posture-and-neck-shoulder-stiffness",
+        "category": "pain",
+        "title": "파주 목·어깨 한의원 | 스마트폰 뒤 심해지는 결림",
+        "excerpt": "목과 어깨의 무거움, 화면을 보는 자세와 생활에서 조정할 점을 원문에 맞춰 정리했습니다.",
+        "takeaways": [
+          "스마트폰을 오래 본 뒤 목과 어깨의 불편함이 달라지는지 살펴봅니다.",
+          "두통·눈의 피로·팔 저림 등 함께 느끼는 증상도 이야기합니다.",
+          "화면을 눈높이에 맞추고 오래 유지한 자세를 조정하는 내용을 담았습니다."
+        ],
+        "sections": [
+          {
+            "heading": "아침부터 목이 뻣뻣하고 어깨가 무겁다면",
+            "paragraphs": [
+              "진료실에서는 아침에 목이 뻣뻣하거나 어깨가 눌린 듯 무겁고 답답하다는 이야기를 듣습니다. 원문은 목·어깨 결림과 거북목을 설명하며 스마트폰을 오래 사용하는 생활을 함께 살펴봅니다. 화면을 보는 동안 같은 자세가 이어지면 목과 어깨에 부담이 쌓일 수 있다는 내용입니다.",
+              "목과 어깨의 뻐근함 외에 두통과 어지러운 느낌, 팔 저림도 원문에 언급됩니다. 어떤 부위가 불편한지와 함께 스마트폰을 본 뒤 증상이 어떻게 달라지는지 살펴보는 맥락입니다. 아침의 뻣뻣함과 평소 어깨의 무거움, 오래 앉아 있을 때 집중하기 어려운 느낌도 소개합니다."
+            ]
+          },
+          {
+            "heading": "긴장한 근육과 주변의 불편함을 살핍니다",
+            "paragraphs": [
+              "원문은 목과 어깨의 근육이 긴장한 상태를 살피고 침과 약침, 부항을 사용하는 진료를 소개합니다. 스마트폰 사용 중 뭉치는 승모근과 견갑 주변도 언급하며, 자주 느끼는 결림과 몸 상태를 함께 보는 내용입니다.",
+              "단순히 목이 아프다는 표현만이 아니라 어깨가 무겁고 당기는 느낌, 두통과 눈의 피로, 팔 저림이 동반되는지도 살펴봅니다. 원문은 이런 불편함이 있는 상황에서 치료와 일상의 자세를 함께 안내합니다."
+            ]
+          },
+          {
+            "heading": "화면 높이와 오래 유지한 자세를 조정합니다",
+            "paragraphs": [
+              "생활에서는 스마트폰을 눈높이에 맞춰 사용하는 방법을 소개합니다. 또 오랫동안 같은 자세를 유지했다면 중간에 자세를 다시 조정하도록 안내합니다. 원문은 화면을 보는 생활과 목·어깨에 쌓이는 긴장을 함께 살펴보는 방향으로 설명합니다.",
+              "아침의 뻣뻣함과 어깨의 무거움이 반복되거나 스마트폰 사용 뒤 특히 불편해진다면 그 양상을 이야기해 보실 수 있습니다. 파주 봉일천 오성한의원에서는 목과 어깨에서 느끼는 불편함을 듣고 진료합니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224098920249",
+        "source_title": "목 어깨 결림 거북목, 파주 봉일천 오성한의원",
+        "published_date": "2025-12-06",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 756,
+      "heading_characters": 65,
+      "total_characters": 821,
+      "source_sha256": "b43ca833f84e423d577430867a280d7ef61205d49a6b2d06c7cc112f798a3be3",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224098920249.html",
+      "sections_support": [
+        {
+          "heading": "아침부터 목이 뻣뻣하고 어깨가 무겁다면",
+          "paragraph_support": [
+            [
+              7,
+              8,
+              13
+            ],
+            [
+              15,
+              24,
+              28
+            ]
+          ]
+        },
+        {
+          "heading": "긴장한 근육과 주변의 불편함을 살핍니다",
+          "paragraph_support": [
+            [
+              33,
+              37,
+              43,
+              49
+            ],
+            [
+              26,
+              51,
+              58
+            ]
+          ]
+        },
+        {
+          "heading": "화면 높이와 오래 유지한 자세를 조정합니다",
+          "paragraph_support": [
+            [
+              47,
+              53,
+              55
+            ],
+            [
+              20,
+              28,
+              60
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "스마트폰이 모든 통증의 원인이라는 주장, 통증의 필연성·즉각적 효과·치료의 우월성을 제외하고 실제 증상과 자세 안내를 유지했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224098920249",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "39b6dcd845ac369b44e4e904cbb87ac2a48f3c5a11e890c7b36d25aabd8fa26a"
+      }
+    },
+    {
+      "source_id": "naver-224084244458",
+      "article": {
+        "slug": "gongjindan-types-pill-quantities-and-taking-consultation",
+        "category": "herbal",
+        "title": "파주 공진단 한의원 | 종류와 복용 상담",
+        "excerpt": "피로와 체력 저하로 공진단을 알아볼 때의 종류 선택, 환 수와 복용 상담에 관한 원문을 정리했습니다.",
+        "takeaways": [
+          "원문은 피로·체력·집중력 등의 고민과 공진단 상담을 소개합니다.",
+          "사향의 함량에 따른 종류와 개별 상태를 살피는 진맥을 설명합니다.",
+          "낱개·10환 단위의 처방과 복용 방식에 관한 상담을 담았습니다."
+        ],
+        "sections": [
+          {
+            "heading": "피로와 체력 저하로 공진단을 알아볼 때",
+            "paragraphs": [
+              "피로가 쌓이고 집중이 잘 되지 않거나 잠을 자도 개운하지 않다고 느끼는 날이 있습니다. 원문은 이런 상황에서 알아보는 보약 중 하나로 공진단을 소개합니다. 업무와 스트레스가 많은 직장인, 체력이 떨어졌다고 느끼는 분 등 서로 다른 복용 목적을 함께 이야기합니다.",
+              "수험생이나 집중력 저하가 고민인 학생, 운동량이 많거나 쉽게 지치는 분도 원문에 언급됩니다. 같은 공진단을 알아보더라도 어떤 이유로 복용을 고려하는지는 다를 수 있습니다. 오성한의원에서는 개인의 체질과 건강 상태를 살펴 한의사가 처방한다고 설명합니다."
+            ]
+          },
+          {
+            "heading": "사향의 함량과 종류를 구분해 상담합니다",
+            "paragraphs": [
+              "원문은 사향을 공진단의 중요한 약재로 소개하며, 그 함량에 따라 종류를 나누어 설명합니다. 환자 개개인의 상태에 맞게 진맥한 뒤 처방하고, 복용 방법과 시기도 함께 안내한다고 이야기합니다. 종류를 고르는 일과 현재 상태를 살피는 진료가 연결되는 내용입니다.",
+              "원문에 소개된 공진단은 낱개와 10환 단위로도 처방받을 수 있습니다. 어떤 단위로 준비할지뿐 아니라 어떻게 복용할지도 함께 설명합니다. 개인의 상태를 살펴 상담하는 처방이라는 원문의 맥락을 유지한 안내입니다."
+            ]
+          },
+          {
+            "heading": "환 수와 복용 방식에 관한 이야기",
+            "paragraphs": [
+              "원문은 필요할 때 하나씩 복용하는 방식과 일정 기간 이어서 복용하는 방식을 나누어 소개합니다. 공진단을 알아보는 목적과 몸 상태를 생각하면서 복용 방법을 상담하는 내용입니다. 환 수만 정하는 것에 그치지 않고 복용 시기와 방식을 함께 이야기합니다.",
+              "피로와 체력의 변화 때문에 공진단을 생각하고 있다면 현재의 불편함과 복용 목적을 이야기해 보실 수 있습니다. 파주 봉일천 오성한의원에서는 진맥과 상담을 거쳐 종류와 복용 방법을 안내한다고 원문에서 설명합니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224084244458",
+        "source_title": "파주 봉일천 공진단, 조리읍 오성한의원",
+        "published_date": "2025-11-26",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 799,
+      "heading_characters": 60,
+      "total_characters": 859,
+      "source_sha256": "857ad5140bf76b23065751d771d9295fea08ebf9f3174f66259b04a50526eedb",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224084244458.html",
+      "sections_support": [
+        {
+          "heading": "피로와 체력 저하로 공진단을 알아볼 때",
+          "paragraph_support": [
+            [
+              9,
+              30,
+              31
+            ],
+            [
+              32,
+              34,
+              36
+            ]
+          ]
+        },
+        {
+          "heading": "사향의 함량과 종류를 구분해 상담합니다",
+          "paragraph_support": [
+            [
+              39,
+              41,
+              43
+            ],
+            [
+              41,
+              46
+            ]
+          ]
+        },
+        {
+          "heading": "환 수와 복용 방식에 관한 이야기",
+          "paragraph_support": [
+            [
+              43,
+              48,
+              50
+            ],
+            [
+              41,
+              52,
+              57
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "노화 예방·뇌신경 재생·기억력 등 임상효과 입증의 단정과 30환 복용의 업그레이드 보장은 제외했습니다. 원문의 종류·환 수·복용 상담을 유지했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224084244458",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "41b25cd8aecbc442e292864158a7a3df5d46ec709e90ebabf30fb04f7ba45789"
+      }
+    },
+    {
+      "source_id": "naver-224070850284",
+      "article": {
+        "slug": "cooling-gel-roll-on-form-and-comparison-with-warming-cream",
+        "category": "treatment",
+        "title": "파주 바르는 파스 한의원 | 쿨링겔의 형태와 사용감",
+        "excerpt": "볼 형태로 바르는 쿨링겔과 튜브형 한방크림의 제형·사용감에 관한 원문을 정리했습니다.",
+        "takeaways": [
+          "원문은 시원한 사용감의 볼 형태 겔을 소개합니다.",
+          "손으로 짜서 펴 바르는 한방크림과 도포 방식을 비교합니다.",
+          "휴대와 보관, 바르는 제품을 알아보는 환자의 상담 맥락을 담았습니다."
+        ],
+        "sections": [
+          {
+            "heading": "시원한 바르는 제형을 알아볼 때",
+            "paragraphs": [
+              "원문은 바로 한방크림을 소개한 글에서 잠깐 언급했던 쿨링겔을 따로 설명합니다. 바르는 파스 중 시프겔을 찾지만 주변에서 구하기 어렵다는 분들에게 소개한 글입니다. 쿨링겔은 볼이 달린 한방 마사지 겔 형태로 안내하며, 박하향이 나고 치자 성분이 함유되어 있다고 설명합니다.",
+              "원문에서 강조하는 특징은 간편하게 바를 수 있는 형태와 시원한 사용감입니다. 도포한 뒤 끈적거림이 적은 겔로 소개하며, 보관하고 휴대하기 편한 용기라는 점도 설명합니다. 붙이는 형태 외에 다른 제형을 알아보는 분에게 어떤 모양의 제품인지 알려주는 내용입니다."
+            ]
+          },
+          {
+            "heading": "볼 형태로 문질러 바르는 쿨링겔",
+            "paragraphs": [
+              "쿨링겔은 볼 부분을 살짝 누르며 문질러 바르는 방식입니다. 원문은 물파스처럼 바르는 모습을 생각하면 이해하기 쉽다고 설명합니다. 붙이는 파스나 강한 자극의 제품을 쓰기 어려웠던 경우도 언급하며, 바르는 제형과 사용감을 함께 소개합니다.",
+              "비교 대상으로 소개한 바로 한방크림은 튜브에서 적당량을 짜서 불편한 부위에 펴 바르는 형태입니다. 쿨링겔이 시원한 느낌이라면 한방크림은 열감이 느껴지는 사용감으로 설명합니다. 같은 바르는 제품을 이야기하더라도 용기와 도포 방식이 다르다는 점을 담았습니다."
+            ]
+          },
+          {
+            "heading": "몸의 불편함과 제품에 관한 상담",
+            "paragraphs": [
+              "원문은 관절이나 근육이 붓고 아픈 상황, 열감이 동반되는 통증과 관련해 쿨링겔을 소개합니다. 시원한 바르는 제형을 알아보는 분은 현재 어떤 부위가 불편한지와 함께 제품의 형태와 사용감에 관한 궁금한 점을 오성한의원에서 상담해 보실 수 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/224070850284",
+        "source_title": "바르는파스 쿨링겔, 시프겔과 동일성분 비대면처방 가능",
+        "published_date": "2025-11-11",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 704,
+      "heading_characters": 51,
+      "total_characters": 755,
+      "source_sha256": "47427ec569262f94ce4b6144271c95fe7ae30cfadb7bf62d119266acb7cf33e7",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-224070850284.html",
+      "sections_support": [
+        {
+          "heading": "시원한 바르는 제형을 알아볼 때",
+          "paragraph_support": [
+            [
+              2,
+              7,
+              9,
+              14
+            ],
+            [
+              16,
+              18,
+              29
+            ]
+          ]
+        },
+        {
+          "heading": "볼 형태로 문질러 바르는 쿨링겔",
+          "paragraph_support": [
+            [
+              25,
+              27,
+              29
+            ],
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "heading": "몸의 불편함과 제품에 관한 상담",
+          "paragraph_support": [
+            [
+              35,
+              42
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "시프겔과 동일 성분이라는 미확인 주장·피부 알레르기 없음·효과의 우월성과 일률적인 비대면 처방 절차는 제외했습니다. 원문의 제형·도포 방식·사용감과 상담 맥락만 유지했습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-224070850284",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "be75caada0e889a7e2499cc23e7d1f69b3f8fe64da9d988730c63196ae90f554"
+      }
+    },
+    {
+      "source_id": "naver-223185213812",
+      "article": {
+        "slug": "daily-health-rhythm-food-exercise-rest-and-treatment",
+        "category": "lifestyle",
+        "title": "파주 건강관리 한의원 | 식사·운동·휴식의 리듬",
+        "excerpt": "식사와 운동, 휴식과 마음의 안정이라는 생활 요소를 함께 바라보는 원문의 건강관리 관점을 정리했습니다.",
+        "takeaways": [
+          "원문은 건강을 식단·운동·휴식·마음의 안정이 함께하는 과정으로 설명합니다.",
+          "한약과 침, 물리치료, 운동요법과 생활습관 안내를 예로 듭니다.",
+          "치료와 일상에서 실천할 생활을 함께 살피는 취지를 담았습니다."
+        ],
+        "sections": [
+          {
+            "heading": "건강한 리듬을 이루는 생활의 요소",
+            "paragraphs": [
+              "건강은 식단이나 운동 하나만으로 설명하기 어렵습니다. 원문은 식단과 운동, 휴식, 마음의 안정 같은 여러 요소가 조화를 이루는 과정으로 건강을 이야기합니다. 지친 일상에서 몸과 마음의 리듬을 함께 살피자는 내용을 담은 글입니다.",
+              "여기에서 말하는 리듬은 특별한 한 가지 비법보다 일상의 여러 요소를 함께 바라보는 관점입니다. 원문은 진료를 통해 몸 상태를 살피는 일과 생활에서 건강을 관리하는 일을 함께 소개합니다. 치료를 받는 시간과 별개로 하루하루 이어가는 식사와 움직임, 쉼의 맥락을 생각하는 내용입니다."
+            ]
+          },
+          {
+            "heading": "원문에 소개된 한의원 진료의 예",
+            "paragraphs": [
+              "원문은 한의원에서 제공하는 치료의 예로 한약과 침, 물리치료를 나누어 설명합니다. 한약은 체질을 살펴 맞춤 처방을 구성하는 과정으로 소개합니다. 침 치료는 한의학의 대표적인 치료 방법으로 안내하며, 몸 상태를 살피는 진료의 한 부분으로 설명합니다.",
+              "부항과 전침 등의 물리치료도 함께 소개합니다. 원문은 근육의 통증과 움직임의 불편함을 다루는 진료의 구성으로 이 치료들을 설명합니다. 한약과 침, 물리치료를 각각 나열하는 데서 그치지 않고, 몸 상태와 일상의 건강한 흐름을 함께 살피려는 취지를 담고 있습니다."
+            ]
+          },
+          {
+            "heading": "일상에서 이어가는 운동과 생활습관",
+            "paragraphs": [
+              "원문은 운동요법과 생활습관 개선도 건강관리의 요소로 소개합니다. 체력과 스트레스를 함께 살피는 움직임, 규칙적인 생활과 식사, 운동, 적절한 휴식 등을 예로 듭니다. 어느 한 요소만 따로 떼어 보기보다 하루의 생활이 어떻게 이어지는지 함께 돌아보는 내용입니다.",
+              "오성한의원은 진료뿐 아니라 실천할 수 있는 생활습관도 함께 안내하겠다고 원문에서 이야기합니다. 하루하루의 리듬을 만들어 가족과 건강한 일상을 이어가고자 하는 방향입니다. 식사와 운동, 쉬는 시간과 마음의 안정 등 현재 생활을 이야기하며 몸 상태와 건강관리의 방향을 함께 살펴보실 수 있습니다."
+            ]
+          }
+        ],
+        "source_url": "https://blog.naver.com/ohsunghani/223185213812",
+        "source_title": "건강한 리듬을 찾으세요",
+        "published_date": "2023-08-16",
+        "website_published": "2026-12-02"
+      },
+      "body_characters": 874,
+      "heading_characters": 53,
+      "total_characters": 927,
+      "source_sha256": "4c601e16ba951523b3ea98f528d7b9fb15b7b918cdff4c75d5a08163c4b957cd",
+      "source_file": "/workspace/work/blog-source-inventory-2026-12-02/html/naver-223185213812.html",
+      "sections_support": [
+        {
+          "heading": "건강한 리듬을 이루는 생활의 요소",
+          "paragraph_support": [
+            [
+              7,
+              9
+            ],
+            [
+              12,
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "heading": "원문에 소개된 한의원 진료의 예",
+          "paragraph_support": [
+            [
+              16,
+              17
+            ],
+            [
+              16,
+              18
+            ]
+          ]
+        },
+        {
+          "heading": "일상에서 이어가는 운동과 생활습관",
+          "paragraph_support": [
+            [
+              19,
+              20
+            ],
+            [
+              9,
+              22,
+              24
+            ]
+          ]
+        }
+      ],
+      "reviewed": true,
+      "editorial_note": "최적화된 치료라는 우월성·독소 배출·효과 보장 대신 원문의 생활 요소와 치료 소개를 유지했습니다. 진료철학 카테고리로 옮기지 않았습니다.",
+      "reviewed_date": "2026-12-02",
+      "review_scope": "Title, excerpt, takeaways, headings and every paragraph compared with the actual original source. All cited source blocks, original titles and dates rechecked unchanged on the public blog. This records editorial fidelity, not independent clinical validation.",
+      "live_source_recheck": {
+        "source_id": "naver-223185213812",
+        "status": 200,
+        "title_and_date_unchanged": true,
+        "all_cited_source_blocks_unchanged": true,
+        "sha256": "c4361dbe44a673806d6470e7961e8d9ccf6a24f5ff03f62c61eab022f3723f12"
+      }
+    }
+  ]
+}
